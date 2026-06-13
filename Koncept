@@ -1,23 +1,59 @@
 Przychodnia
-
-Klasy:
-    Pacjent
-        ID
-        Imie
-        Nadchodzace_zabiegi
-        Historia_zabiegow
-    Pracownik
-        ID
-        Imie
-        Stanowisko
-        Nadchodzace_zabiegi
-    Zabieg
-        ID
-        Usluga
-        Gabinet
-        Data
-Metody:
-    Dodaj_zabieg
-    Zatrudnij_Pracownika
-    Dodaj_Pacjenta
-
+    Klasy
+        Pacjent
+            ID
+            Imię
+            Nazwisko
+            Data_urodzenia
+            Telefon
+            Nadchodzące_wizyty
+            Historia_wizyt
+        Pracownik
+            ID
+            Imię
+            Nazwisko
+            Stanowisko
+            Specjalizacja
+            Grafik
+            Nadchodzące_wizyty
+        Lekarz (dziedziczy po Pracownik)
+            Numer_prawa_wykonywania_zawodu
+            Specjalizacja
+            Gabinet
+            ID
+            Numer_gabinetu
+            Wyposażenie
+        Wizyta
+            ID
+            Pacjent
+            Lekarz
+            Gabinet
+            Data
+            Godzina
+            Status
+        Przychodnia
+            Nazwa
+            Adres
+            Lista_pacjentów
+            Lista_pracowników
+            Lista_wizyt
+            Lista_gabinetów
+    Metody
+        Zarządzanie pacjentami
+            Dodaj_Pacjenta
+            Usuń_Pacjenta
+            Wyszukaj_Pacjenta
+            Wyświetl_Historię_Wizyt
+        Zarządzanie pracownikami
+            Zatrudnij_Pracownika
+            Zwolnij_Pracownika
+            Wyświetl_Grafik
+        Zarządzanie wizytami
+            Umów_Wizytę
+            Odwołaj_Wizytę
+            Przełóż_Wizytę
+            Dodaj_Wynik_Wizyty
+        Zarządzanie usługami
+            Dodaj_Usługę
+            Usuń_Usługę
+            Aktualizuj_Cenę
