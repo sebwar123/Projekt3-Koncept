@@ -1,0 +1,23 @@
+Przychodnia
+
+Klasy:
+    Pacjent
+        ID
+        Imie
+        Nadchodzace_zabiegi
+        Historia_zabiegow
+    Pracownik
+        ID
+        Imie
+        Stanowisko
+        Nadchodzace_zabiegi
+    Zabieg
+        ID
+        Usluga
+        Gabinet
+        Data
+Metody:
+    Dodaj_zabieg
+    Zatrudnij_Pracownika
+    Dodaj_Pacjenta
+
